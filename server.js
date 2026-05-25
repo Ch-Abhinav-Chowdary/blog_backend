@@ -1,12 +1,12 @@
 import express from 'express'
 import { connect } from 'mongoose'
-import { config } from 'dotenv'
+import { config } from 'dotenv';
 import { userRoute } from './APIs/userAPI.js'
 import { authorRoute } from './APIs/authorAPI.js'
 import { adminRoute } from './APIs/adminAPI.js'
 import cookieParser from 'cookie-parser'
 import { commonRouter } from './APIs/commonAPI.js'
-import cors from 'cors'
+import cors from 'cors';
 
 
 config()//process .env
